@@ -1,17 +1,22 @@
-👋 Hi, I’m @BoboevMuhammad 22408402
+# Muhammad Boboev (`@BoboevMuhammad`)
 
-👀 I’m interested in IT
+**Machine Learning Engineer**
 
-🌱 I’m currently learning javascript with python
+I am an aspiring Machine Learning Engineer focused on designing, training, and deploying intelligent systems. With a foundation in Python and software development, I am passionate about transforming complex data into scalable, real-world AI solutions.
 
-💞️ I’m looking to collaborate on Google
+### Core Focus & Current Work
+* **Focus Areas:** Supervised & Unsupervised Learning, Deep Learning, Natural Language Processing (NLP), and Data Engineering.
+* **Currently Learning:** Model optimization, end-to-end ML pipelines, and cloud deployment architectures.
+* **Collaboration:** Open to contributing to open-source machine learning repositories, research implementations, and collaborative software projects.
 
-📫 How to reach me in my moble phone?
+### Technical Stack
+* **Languages:** Python, JavaScript, SQL
+* **Machine Learning & AI:** PyTorch, TensorFlow, Scikit-Learn
+* **Data Analysis & Visualization:** Pandas, NumPy, Matplotlib
+* **Developer Tools:** Git, GitHub, Docker, Jupyter
 
-😄 Pronouns: gorgeous and fascinating person with a lot of capabilities
+### Connect With Me
+* **GitHub:** @BoboevMuhammad(https://github.com/BoboevMuhammad)
+* **LinkedIn:** MuhammadBoboev
+* **Email:** boboevm888@gamil.com
 
-
-<!---
-BoboevMuhammad/BoboevMuhammad is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
