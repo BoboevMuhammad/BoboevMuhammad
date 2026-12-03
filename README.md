@@ -10,7 +10,7 @@ I am an aspiring Machine Learning Engineer focused on designing, training, and d
 * **Collaboration:** Open to contributing to open-source machine learning repositories, research implementations, and collaborative software projects.
 
 ### Technical Stack
-* **Languages:** Python, JavaScript, SQL
+* **Languages:** Python, Java, SQL
 * **Machine Learning & AI:** PyTorch, TensorFlow, Scikit-Learn
 * **Data Analysis & Visualization:** Pandas, NumPy, Matplotlib
 * **Developer Tools:** Git, GitHub, Docker, Jupyter
